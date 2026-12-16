@@ -9,8 +9,8 @@ Inventory reviewed December 16, 2026. The default branch, review PRs, and deploy
 | [anevum-web](https://github.com/devonalanakins/anevum-web) | Studio web source and creative experiments | [Creative homepage in draft review](https://github.com/devonalanakins/anevum-web/pull/817) |
 | [devonakins.com](https://github.com/devonalanakins/devonakins.com) | Personal website, writing, research, and browser experiments | Source and release history |
 | [open-lab](https://github.com/devonalanakins/open-lab) | Index for scientific study materials | [Study workbench in draft review](https://github.com/devonalanakins/devonakins.com/pull/179) |
-| [devon-station](https://github.com/devonalanakins/devon-station) | Personal workspace engineering | [Native workspace in draft review](https://github.com/devonalanakins/devon-station/pull/71) |
-| [knowledge](https://github.com/devonalanakins/knowledge) | Self-hostable wiki and records engine | Source and local development guide |
+| [devon-station](https://github.com/devonalanakins/devon-station) | Retired standalone workspace | [Operational retirement checkpoint](https://github.com/devonalanakins/devon-station/issues/53) |
+| [knowledge](https://github.com/devonalanakins/knowledge) | Self-hostable records engine. Standalone app roadmap parked. | Source and local development guide |
 | [merit](https://github.com/devonalanakins/merit) | Engineering review and test-evidence toolkit | Source and CLI guide |
 | [rhen](https://github.com/devonalanakins/rhen) | Experimental programming language and source emitters | [Language foundation in draft review](https://github.com/devonalanakins/rhen/pull/1) |
 | [invariant](https://github.com/devonalanakins/invariant) | Exact-lossless compression and benchmarking research | [Experiment 001 in draft review](https://github.com/devonalanakins/invariant/pull/1) |

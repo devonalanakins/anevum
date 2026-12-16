@@ -9,7 +9,7 @@ ANEVUM is Devon’s family creative studio for original fiction, worlds, and int
 ## Personal software and research
 
 - [DevonAkins.com](https://github.com/devonalanakins/devonakins.com) holds Devon’s portfolio and educational browser experiments.
-- [DevonStation](https://github.com/devonalanakins/devon-station) and [Knowledge](https://github.com/devonalanakins/knowledge) are independent personal workspace and records projects.
+- [DevonStation](https://github.com/devonalanakins/devon-station) and [Knowledge](https://github.com/devonalanakins/knowledge) preserve independent personal workspace and records engineering. DevonStation’s standalone product is retired and Knowledge’s standalone app roadmap is parked.
 - [Merit](https://github.com/devonalanakins/merit), [Rhen](https://github.com/devonalanakins/rhen), and [Invariant](https://github.com/devonalanakins/invariant) cover engineering evidence, language design, and compression research.
 
 [Historical audits and handoffs](handoffs/) preserve earlier decisions and project history.
